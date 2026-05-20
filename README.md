@@ -43,4 +43,4 @@ Para el desarrollo de este proyecto, se han seguido los siguientes hitos:
 *   `README.md`: Documentación del proyecto.
 
 ## 👤 Autor
-*   **Tu Nombre** - [xhemanue](https://github.com/xhemanue)
+*   **José Manuel López** - [xhemanue](https://github.com/xhemanue)
